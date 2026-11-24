@@ -1,3 +1,7 @@
 .venv/
 venv/
 __pycache__/
+azuredatalake/.venv/
+azuredatalake/query_datalake_files/files_cache
+snowprocert/.venv/
+.snowflake/connections.toml
