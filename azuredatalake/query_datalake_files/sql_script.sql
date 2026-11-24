@@ -7,7 +7,7 @@
 --   source_file       = name of the .orc file the row came from (optional)
 --
 -- Keep it to ONE statement. 03_run_query.py runs it exactly as written, once, and writes
--- the result to aggregated_op_results.csv and .txt.
+-- the result to the file named OUTPUT_FILE in 01_test_connection.py (aggregated_op_results.csv).
 
 SELECT
     'Datalake'                                  AS Environment,
